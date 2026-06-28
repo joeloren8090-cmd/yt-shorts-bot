@@ -67,8 +67,8 @@ KNOWLEDGE_BASE = [
     # CTA METHOD
     "2-CTA (Call to Action) method to get subscribers without hurting retention: CTA 1 = Visual CTA (VCTA) — subtle visual on screen, like a subscribe button integrated into video content, don't verbally ask yet. CTA 2 = Visual + Audio CTA (VACTA) — near the end during high tension moment, say something integrated like 'Subscribe if you think I'll survive' or 'Subscribe if you love your mom.' Never pause video to ask. Always integrate CTA with tension. Asking too hard pushes viewers away.",
     
-    # NICHE FINDING WITH VERLO
-    "Verlo AI (verlo.ai) is the best tool for finding viral niches. Shows outlier videos across YouTube and TikTok. Check TikTok tab first — TikTok trends predict what will pop on YouTube. Look for videos with 10,000+ outlier score. Check niche views (e.g., Brain Rot = 134.9M views in a month). Use to find niches that are repeatable, not one-hit-wonders. Saturation is okay — just be the best supply for high demand.",
+    # NICHE FINDING WITH NICHE SPY
+    "The best tool for finding viral niches is Niche Spy. It shows trending niches across YouTube Shorts and TikTok. Check TikTok trends first — what blows up on TikTok usually hits YouTube 2-4 weeks later. Look for niches with consistent high view counts, not just one-hit-wonders. Saturation is okay — just be the best supply for high demand. Use Niche Spy to track competitor channels, find outlier videos, and spot emerging trends before they peak.",
     
     # AVOIDING BANS
     "Avoid YouTube bans: No spam hashtags (viral hashtags from India/Pakistan bots inflate views artificially — YouTube bans channels using them). No repetitive content with same titles. No re-uploading same clips everywhere. No mass-produced AI slideshow videos. No same script structure across channels. If banned: Gmail gets terminated, AdSense terminated, can never re-monetize with same ID. Change hashtags gradually (30-40 at a time) not all at once.",
@@ -199,4 +199,3 @@ async def on_message(message):
             await message.reply(f"Sorry, hit an error: {str(e)}")
 
 bot.run(DISCORD_TOKEN)
-  
