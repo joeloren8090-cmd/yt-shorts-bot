@@ -146,7 +146,7 @@ client = OpenAI(
 def ask_grok(question, context_chunks):
     context = "\n\n".join(context_chunks)
     response = client.chat.completions.create(
-        model="llama3-70b-8192",
+        model="llama-3.3-70b-versatile",
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT + f"\n\nRelevant knowledge:\n{context}"},
             {"role": "user", "content": question}
